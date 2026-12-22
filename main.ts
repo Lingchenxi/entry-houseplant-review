@@ -12,6 +12,8 @@
 // Sunlight rotation counts as leadership theatre.
 // One sentence, one review, one verdict delivered.
 // Management by remorse is the closing sting.
+// Revision two: guilt watering can kept as punchline.
+// Final check: review voice holds from start to finish.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
   "Performance review: exceeds expectations at apologizing to a plant he forgot for three weeks; needs improvement - his watering schedule is just guilt with a watering can.";
