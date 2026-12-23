@@ -12,8 +12,8 @@
 // Revision pass beta: succulent promotion locked firmly in.
 // Author note one: final line chosen for the final round.
 // Author note two: length rechecked under the cap twice.
-// Edit alpha this session: PIP opening confirmed final here.
-// Edit beta this session: final line ready to ship now.
+// Edit alpha this session: PIP opening confirmed, rival kept.
+// Edit beta this session: final line checked and ready to ship.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
   "Performance review: placed on a PIP after the third drought; the succulent in the corner has been promoted above me.";
