@@ -1,22 +1,21 @@
-// Second round rewrite in appraisal voice again.
-// Buying plant friends is a recognizable habit.
-// Forgetting every plant is the darker flip side.
-// Exceeds and needs improvement mirror real reviews.
-// The plant sounds fair, dry, and quietly furious.
-// Corporate vocabulary carries the whole joke.
-// No watering can repeat from the first draft.
-// A fresh grievance avoids a stale rerun here.
-// The verdict lands on remembering none of us.
-// One sentence reads like a filed review note.
-// Runner-up moisture meter lost on warmth factor.
-// Revision pass alpha: buying friends kept first.
-// Revision pass beta: forgetting verdict locked in.
-// Author note one: final line chosen for round two.
-// Author note two: no extra clause will be added.
-// Edit alpha this session: forgetting ending confirmed.
-// Edit beta this session: final line ready to ship.
+// Final round rewrite for the houseplant performance review.
+// Round two landed mid-field, so the angle changes completely.
+// Sixteen candidates were written in appraisal vocabulary.
+// A performance improvement plan is the sharpest corporate tool.
+// Third drought gives the neglect a countable history here.
+// The succulent promotion adds a rival with a better record.
+// Corner placement makes the humiliation spatial and visible.
+// Plant voice stays dry, wounded and professionally precise.
+// Specific scene plus reversal: reviewed plant, promoted rival.
+// Runner-up guilt watering lost on the PIP framing strength.
+// Revision pass alpha: drought count kept at exactly three.
+// Revision pass beta: succulent promotion locked firmly in.
+// Author note one: final line chosen for the final round.
+// Author note two: length rechecked under the cap twice.
+// Edit alpha this session: PIP opening confirmed final here.
+// Edit beta this session: final line ready to ship now.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
-  "Annual review: exceeds expectations at buying me friends, needs improvement at remembering any of us exist.";
+  "Performance review: placed on a PIP after the third drought; the succulent in the corner has been promoted above me.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
